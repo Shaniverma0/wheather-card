@@ -1,0 +1,55 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="whaether.css">
+</head>
+
+<body>
+
+<div class="weather-card">
+
+    <!-- Search -->
+    <div class="search-box">
+        <input type="text" id="cityInput" placeholder="Search">
+        <button onclick="getWeather()">🔍</button>
+    </div>
+
+    <!-- Weather Icon -->
+    <div class="weather-icon" id="weatherIcon">
+        ⛅
+    </div>
+
+    <!-- Temperature -->
+    <div class="temp" id="temperature">--°C</div>
+    <div class="city" id="cityName">Search City</div>
+
+    <!-- Bottom Info -->
+    <div class="bottom-info">
+
+        <div class="info">
+            <span>💧</span>
+            <div>
+                <p id="humidity">--%</p>
+                <small>Humidity</small>
+            </div>
+        </div>
+
+        <div class="info">
+            <span>🌬️</span>
+            <div>
+                <p id="wind">-- km/h</p>
+                <small>Wind Speed</small>
+            </div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="wheather.js"></script>
+
+</body>
+</html>
